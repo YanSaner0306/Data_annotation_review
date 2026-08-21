@@ -1,0 +1,20 @@
+{
+  "stage": "Stage1-输入文件",
+  "tab": "2 输入文件",
+  "file_count": 1,
+  "files": [
+    {
+      "name": "儿童画报_第125期.pdf",
+      "size": "3.15 MB",
+      "preview_url": "https://www.skyvendorise.com/api/v1/label/file/doc-preview?bucket=siriser&docKey=SjrFOQ3rTle0hJzsgKS",
+      "note": "PDF 扫描件预览通过 iframe doc-preview 端点加载，未下载本地副本"
+    }
+  ],
+  "input_assessment_options": [
+    "文件不完整",
+    "文件不相关",
+    "数据格式不正确",
+    "缺失关键字段",
+    "无问题"
+  ]
+}

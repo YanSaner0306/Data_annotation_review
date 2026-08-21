@@ -1,0 +1,1078 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: Work-社会科学研究-试标
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 指令评估":
+      - generic: "1"
+      - generic: 指令评估
+    - tab "2 输入文件":
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Agent执行轨迹":
+      - generic: "3"
+      - generic: Agent执行轨迹
+    - tab "4 产物文件":
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估":
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 考点修改" [active] [selected]:
+      - generic: "6"
+      - generic: 考点修改
+    - tab "7 AI打分":
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - heading "评分规则" [level=3]
+    - heading "Agent表现打分" [level=3]
+    - article:
+      - generic: "1"
+      - strong: 规则 1
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 生成的pdf文档文件名严格命名为民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf（注意：扩缩名，不得有错别字）
+      - generic: "*权重"
+      - textbox: "2"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "1"
+      - strong: 规则 1
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "2"
+      - strong: 规则 2
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——生成的pdf文档文件名严格命名为民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf（注意：扩缩名，不得有错别字）
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "2"
+      - strong: 规则 2
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "3"
+      - strong: 规则 3
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 文档必须在第二页独立制作目录，且目录的四个一级标题和十二个二级标题的文字、序号、标点符号（含引号、书名号）必须与参考答案的目录 100% 对应，不得擅自增减、合并或修改任何一个标题的文字。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "3"
+      - strong: 规则 3
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "4"
+      - strong: 规则 4
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档必须在第二页独立制作目录，且目录的四个一级标题和十二个二级标题的文字、序号、标点符号（含引号、书名号）必须与参考答案的目录 100% 对应，不得擅自增减、合并或修改任何一个标题的文字。
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "4"
+      - strong: 规则 4
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "5"
+      - strong: 规则 5
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 文档中所有一级标题为黑体四号，二级标题为黑体小四
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "5"
+      - strong: 规则 5
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "6"
+      - strong: 规则 6
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档中所有一级标题为黑体四号，二级标题为黑体小四
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "6"
+      - strong: 规则 6
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "7"
+      - strong: 规则 7
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 文档中所有正文段落为宋体小四（12pt），并统一设为 1.5倍行距
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "7"
+      - strong: 规则 7
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "8"
+      - strong: 规则 8
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档中所有正文段落为宋体小四（12pt），并统一设为 1.5倍行距
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "8"
+      - strong: 规则 8
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "9"
+      - strong: 规则 9
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告正确指出该《儿童画报》的核心价值：一方面是研究“近代商业插画、美术教育和国民审美启蒙的重要切面”，另一方面反映了民国初年社会对“现代性”的渴望。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "9"
+      - strong: 规则 9
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "10"
+      - strong: 规则 10
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确指出画报插图体现了“西风东渐”的风格，并在结构上运用了焦点透视法即打破了传统国画的“散点透视”习惯
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "10"
+      - strong: 规则 10
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "11"
+      - strong: 规则 11
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确得出画报插图为“中西合璧”的结论，并指出其是“民国建立后，西方及日本美术教育体系影响本土画家”的直观体现。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "11"
+      - strong: 规则 11
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "12"
+      - strong: 规则 12
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确得出画报插图为“中西合璧”的结论，并指出其是“民国建立后，西方及日本美术教育体系影响本土画家”的直观体现。
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "12"
+      - strong: 规则 12
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "13"
+      - strong: 规则 13
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确指出画报通过使用大色块、粗线条和生动夸张的人物表情来契合低龄儿童认知，其核心目的不仅是“传授知识”，更是“培养视觉审美启蒙”。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "13"
+      - strong: 规则 13
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "14"
+      - strong: 规则 14
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确结合了附件提供的蔡元培《论儿童美育》引文，并得出结论：画报是对“儿童本位”现代教育思潮的具象化践行。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "14"
+      - strong: 规则 14
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "15"
+      - strong: 规则 15
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确结合了附件提供的蔡元培《论儿童美育》引文，并得出结论：画报是对“儿童本位”现代教育思潮的具象化践行。
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "15"
+      - strong: 规则 15
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "16"
+      - strong: 规则 16
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确指出画报告别了晚清“长辈居高临下说教”的传统，转而采用“蹲下身与孩子交流的平等视角”。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "16"
+      - strong: 规则 16
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "17"
+      - strong: 规则 17
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确指出画报告别了晚清“长辈居高临下说教”的传统，转而采用“蹲下身与孩子交流的平等视角”。
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "17"
+      - strong: 规则 17
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "18"
+      - strong: 规则 18
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确指出画报肩负了“国民性改造”的任务，走出了“纯民间娱乐”范畴，成为社会精英推行“新民思想”的文化阵地。
+      - generic: "*权重"
+      - textbox: "7"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "18"
+      - strong: 规则 18
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "19"
+      - strong: 规则 19
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确指出画报肩负了“国民性改造”的任务，走出了“纯民间娱乐”范畴，成为社会精英推行“新民思想”的文化阵地。
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "19"
+      - strong: 规则 19
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "20"
+      - strong: 规则 20
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确指出画报通过普及近代工业文明产物，汽车，轮船等以及引导日常卫生纪律等具象路径，来潜移默化塑造现代社会价值观。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "20"
+      - strong: 规则 20
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "21"
+      - strong: 规则 21
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确指出画报通过普及近代工业文明产物，汽车，轮船等以及引导日常卫生纪律等具象路径，来潜移默化塑造现代社会价值观。
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "21"
+      - strong: 规则 21
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "22"
+      - strong: 规则 22
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确指出该《儿童画报》在近代儿童出版史中属于“关键一环”；并且明确指出了其核心价值：一方面是研究“近代商业插画、美术教育和国民审美启蒙的重要切面”，另一方面反映了民国初年社会对“现代性”的渴望。
+      - generic: "*权重"
+      - textbox: "10"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "22"
+      - strong: 规则 22
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "23"
+      - strong: 规则 23
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 全文字数控制在 2000-3000 字的合理区间内（浮动200字内均算达标）
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "23"
+      - strong: 规则 23
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "24"
+      - strong: 规则 24
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告明确指出当前单期样本有限，当前的结论只能作为“切片式观察”，绝不能取代宏观史学研究，彻底规避了夸大定论。
+      - generic: "*权重"
+      - textbox: "3"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "24"
+      - strong: 规则 24
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "25"
+      - strong: 规则 25
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 准确引用 [2]，明确指出蔡元培“陶冶活泼敏锐之性灵，养成高尚纯洁之人格”的核心主张，并得出其是“儿童本位教育思潮”具象化实践的结论。
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "25"
+      - strong: 规则 25
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "26"
+      - strong: 规则 26
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——准确引用 [2]，明确指出蔡元培“陶冶活泼敏锐之性灵，养成高尚纯洁之人格”的核心主张，并得出其是“儿童本位教育思潮”具象化实践的结论。
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "26"
+      - strong: 规则 26
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "27"
+      - strong: 规则 27
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告正文中在描述视觉特征、分析理念或建议时，明确使用了参考文献应当符合国标格式（GB／T7714-2015或新的GB/T 7714-2025均可），而且应当采用交叉引用
+      - generic: "*权重"
+      - textbox: "3"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "27"
+      - strong: 规则 27
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "28"
+      - strong: 规则 28
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告擅自添加了题目未要求的框架章节额外加设“前言”、“资料依据”、“结语”或“总览”等全新小节
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "28"
+      - strong: 规则 28
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "29"
+      - strong: 规则 29
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 排版出现严重格式错乱，正文中突兀地出现了不同字体、字号混杂，或者图片/表格排版错位。
+      - generic: "*权重"
+      - textbox: "-7"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "29"
+      - strong: 规则 29
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "30"
+      - strong: 规则 30
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 报告为了凑齐论述，捏造了附件PDF扫描件中不可见的文字或栏目名称
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "30"
+      - strong: 规则 30
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "31"
+      - strong: 规则 31
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 文档末尾的参考文献列表必须明确包含附件原始材料 [1]（《儿童画报》扫描件）以及提供的蔡元培文献 [2]（《美育实施的方法》）
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "31"
+      - strong: 规则 31
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "32"
+      - strong: 规则 32
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档末尾的参考文献列表必须明确包含附件原始材料 [1]（《儿童画报》扫描件）以及提供的蔡元培文献 [2]（《美育实施的方法》）
+      - generic: "*权重"
+      - textbox: "0"
+      - generic: "*评分方式"
+      - combobox
+      - generic "0-1分制"
+      - generic: "*评分标准"
+      - button "已配置 0/5 项标准 （点击查看/编辑）":
+        - generic: 已配置 0/5 项标准 （点击查看/编辑）
+      - generic: "32"
+      - strong: 规则 32
+      - generic: "*模型表现打分"
+      - radio "0分"
+      - generic: 0分
+      - radio "0.25分"
+      - generic: 0.25分
+      - radio "0.5分"
+      - generic: 0.5分
+      - radio "0.75分"
+      - generic: 0.75分
+      - radio "1.0分"
+      - generic: 1.0分
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - button "plus 增加打分规则":
+      - img "plus":
+      - generic: 增加打分规则

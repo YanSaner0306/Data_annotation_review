@@ -1,0 +1,55 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "instruction_snapshot_present": true,
+  "input_files_visible": [
+    "儿童画报_第125期.pdf"
+  ],
+  "output_files_visible": [
+    "民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.docx",
+    "民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf",
+    "民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf"
+  ],
+  "trajectory_turn_count_visible": 30,
+  "rubric_numbers_visible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "rubric_count_visible": 32,
+  "ai_score_button_disabled": true,
+  "summary_fields_visible": [
+    "Instance总结说明",
+    "质检说明"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "stage": 1,
+  "instruction_language": "English",
+  "observable": "指令页已采集；网页未显示已有勾选结果。",
+  "findings": [],
+  "english_issue_format": {
+    "original_english": "",
+    "chinese_reason": "",
+    "revised_english": "",
+    "required_when_instruction_issue_is_found": true
+  },
+  "todo": [
+    "人工核对指令是否清晰、真实、资源完整、Rubric覆盖充分。若发现问题，必须填写英文原文→中文修改原因→英文修改结果。"
+  ]
+}

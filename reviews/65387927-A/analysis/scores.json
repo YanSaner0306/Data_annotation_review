@@ -1,0 +1,8 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "mode": null,
+  "scores": [],
+  "todo": "沿用原始评分模式，人工确认后填写。"
+}

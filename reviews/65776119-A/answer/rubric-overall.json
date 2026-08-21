@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "考点赋分不合理"
+  ],
+  "reason": "Rubric 14 的 92-98 硬编码区间与产物呈现的 142 条 OPEN/PENDING_REVIEW 汇总不一致；Rubric 29 的日期要求需要结合实际执行日期判定；Rubric 34 将多个支持标志合并为 Flags，证据粒度不足。建议保留大部分业务覆盖考点，仅修改上述口径/证据要求。",
+  "status": "candidate",
+  "human_confirmed": false
+}
