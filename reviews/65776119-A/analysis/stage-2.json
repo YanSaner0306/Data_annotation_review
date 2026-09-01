@@ -1,0 +1,21 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "stage": 2,
+  "observable": "网页显示未提供轨迹数据地址。",
+  "findings": [
+    {
+      "stage": 2,
+      "label": "无轨迹文件",
+      "status": "candidate",
+      "human_confirmed": false,
+      "problem": "网页明确显示“未提供轨迹数据地址”，因此无法评估 Agent 执行过程。",
+      "location": "Trajectory 页：未提供轨迹数据地址",
+      "evidence": "未提供轨迹数据地址",
+      "treatment": "保留",
+      "confidence": "high"
+    }
+  ],
+  "todo": []
+}

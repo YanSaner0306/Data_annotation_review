@@ -1,0 +1,30 @@
+{
+  "stage": "Stage3-产物文件",
+  "captured_from": "trajectory (page tab not directly captured due to browser nav block)",
+  "expected_deliverables": 1,
+  "files": [
+    {
+      "name": "民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf",
+      "path_in_container": "/app/output/民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf",
+      "format": "PDF",
+      "pages": 6,
+      "file_size_bytes": 264634,
+      "producer": "LibreOffice 7.4 (via python-docx -> DOCX -> PDF)",
+      "pdf_version": "1.6",
+      "page_size": "612 x 792 pts (letter)",
+      "toc_on_page": 2,
+      "word_count_claim": "约 2500 字",
+      "chinese_render_verified": true,
+      "evidence_turns": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    }
+  ],
+  "note": "Task instruction asked for filename ending .PDF (uppercase). Agent wrote .pdf (lowercase). Platform showed '保存成功'. SKILL notes current task had 1 input PDF + 3 output files (1 DOCX + 2 same-named PDFs) but that was the example; this task page enumerated only after Stage1/2 — outputs tab not captured."
+}

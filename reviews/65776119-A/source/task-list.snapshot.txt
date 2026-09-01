@@ -1,0 +1,170 @@
+- complementary:
+  - img "晓天荟聚"
+  - menu:
+    - menuitem "标注中心" [expanded]:
+      - generic: 标注中心
+    - menu:
+      - menuitem "标注任务":
+        - generic: 标注任务
+      - menuitem "质检任务":
+        - generic: 质检任务
+      - menuitem "验收任务":
+        - generic: 验收任务
+      - menuitem "个人工作量":
+        - generic: 个人工作量
+    - menuitem "更多" [expanded]:
+      - generic: 更多
+    - menu:
+      - menuitem "反馈中心":
+        - generic: 反馈中心
+      - menuitem "平台公告":
+        - generic: 平台公告
+      - menuitem "帮助文档":
+        - generic: 帮助文档
+  - generic: Z
+  - generic: ZW姜岩珊
+  - generic: 标注成员
+  - button "用户与组织菜单":
+- main:
+  - button "切换侧边栏":
+  - generic: 标注中心
+  - generic: /
+  - generic: 标注任务
+  - generic "站内通知":
+  - button "切换到亮色":
+  - heading "标注任务" [level=2]
+  - generic: 任务ID：
+  - textbox "请输入任务ID"
+  - generic: 任务名称：
+  - textbox "请输入任务名称"
+  - radiogroup "segmented control":
+    - radio "全部" [checked]
+    - generic "全部"
+    - radio "未完成"
+    - generic "未完成"
+    - radio "已完成"
+    - generic "已完成"
+    - radio "标注错题 question-circle"
+    - text: 标注错题
+    - img "question-circle":
+  - table:
+    - rowgroup:
+      - row "任务名称 任务ID 子任务ID 分包ID 任务状态 领取时间 操作":
+        - columnheader "任务名称"
+        - columnheader "任务ID"
+        - columnheader "子任务ID"
+        - columnheader "分包ID"
+        - columnheader "任务状态"
+        - columnheader "领取时间"
+        - columnheader "操作"
+    - rowgroup:
+      - row "work试标_教育_测试题_200条 42662 65776119 39820917 处理中 2026-08-20 20:28:19 标注 释放":
+        - cell "work试标_教育_测试题_200条"
+        - cell "42662"
+        - cell "65776119"
+        - cell "39820917"
+        - cell "处理中":
+          - generic: 处理中
+        - cell "2026-08-20 20:28:19"
+        - cell "标注 释放":
+          - button "标注":
+            - generic: 标注
+          - button "释放":
+            - generic: 释放
+      - row "Work-社会科学研究-试标 46125 65798045 41258103 处理中 2026-08-20 20:26:55 标注 释放":
+        - cell "Work-社会科学研究-试标"
+        - cell "46125"
+        - cell "65798045"
+        - cell "41258103"
+        - cell "处理中":
+          - generic: 处理中
+        - cell "2026-08-20 20:26:55"
+        - cell "标注 释放":
+          - button "标注":
+            - generic: 标注
+          - button "释放":
+            - generic: 释放
+  - list:
+    - listitem: 共 2 条
+    - listitem "上一页":
+      - button "left" [disabled]:
+        - img "left":
+    - listitem "1":
+      - generic: "1"
+    - listitem "下一页":
+      - button "right" [disabled]:
+        - img "right":
+  - heading "可领取的任务" [level=2]
+  - generic: 任务ID：
+  - textbox "请输入任务ID"
+  - generic: 任务名称：
+  - textbox "请输入任务名称"
+  - table:
+    - rowgroup:
+      - row "任务名称 任务ID 已领取 任务进度 操作":
+        - columnheader "任务名称"
+        - columnheader "任务ID"
+        - columnheader "已领取"
+        - columnheader "任务进度"
+        - columnheader "操作"
+    - rowgroup:
+      - row "Work-数理与地球科学-试标 46135 25/300 8% 领取":
+        - cell "Work-数理与地球科学-试标"
+        - cell "46135"
+        - cell "25/300"
+        - cell "8%":
+          - generic: 8%
+        - cell "领取":
+          - button "领取":
+            - generic: 领取
+      - row "Work-生命与生物科学-试标 46126 28/300 9% 领取":
+        - cell "Work-生命与生物科学-试标"
+        - cell "46126"
+        - cell "28/300"
+        - cell "9%":
+          - generic: 9%
+        - cell "领取":
+          - button "领取":
+            - generic: 领取
+      - row "Work-社会科学研究-试标 46125 21/300 7% 领取":
+        - cell "Work-社会科学研究-试标"
+        - cell "46125"
+        - cell "21/300"
+        - cell "7%":
+          - generic: 7%
+        - cell "领取":
+          - button "领取":
+            - generic: 领取
+      - row "Work-化学与材料科学-试标 46087 25/300 8% 领取":
+        - cell "Work-化学与材料科学-试标"
+        - cell "46087"
+        - cell "25/300"
+        - cell "8%":
+          - generic: 8%
+        - cell "领取":
+          - button "领取":
+            - generic: 领取
+      - row "work试标_政府行政_测试题_200条 42670 21/200 11% 领取":
+        - cell "work试标_政府行政_测试题_200条"
+        - cell "42670"
+        - cell "21/200"
+        - cell "11%":
+          - generic: 11%
+        - cell "领取":
+          - button "领取":
+            - generic: 领取
+  - list:
+    - listitem: 共 8 条
+    - listitem "上一页":
+      - button "left" [disabled]:
+        - img "left":
+    - listitem "1":
+      - generic: "1"
+    - listitem "2":
+      - generic: "2"
+    - listitem "下一页":
+      - button "right":
+        - img "right":
+    - text: 跳至
+    - textbox "页"
+    - text: 页

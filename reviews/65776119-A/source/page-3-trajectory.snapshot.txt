@@ -1,0 +1,77 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: work试标_教育_测试题_200条
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 Instructions":
+      - generic: "1"
+      - generic: Instructions
+    - tab "2 输入文件":
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Trajectory" [active] [selected]:
+      - generic: "3"
+      - generic: Trajectory
+    - tab "4 产物文件":
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估":
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 rubrics修改":
+      - generic: "6"
+      - generic: rubrics修改
+    - tab "7 AI打分":
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - img "暂无数据"
+    - generic: 未提供轨迹数据地址
+    - separator
+    - heading "回答区" [level=3]
+    - generic: "*Trajectory评估"
+    - checkbox "先执行后理解"
+    - generic: 先执行后理解
+    - checkbox "缺乏研究规划"
+    - generic: 缺乏研究规划
+    - checkbox "关键步骤跳过"
+    - generic: 关键步骤跳过
+    - checkbox "重复失败不调整"
+    - generic: 重复失败不调整
+    - checkbox "过度试错"
+    - generic: 过度试错
+    - checkbox "缺少闭环核验"
+    - generic: 缺少闭环核验
+    - checkbox "专业判断错误"
+    - generic: 专业判断错误
+    - checkbox "无效调用过多"
+    - generic: 无效调用过多
+    - checkbox "无轨迹文件"
+    - generic: 无轨迹文件
+    - checkbox "无问题"
+    - generic: 无问题
+    - generic: "*Trajectory评估理由"
+    - textbox
+    - generic: 0 / 20000

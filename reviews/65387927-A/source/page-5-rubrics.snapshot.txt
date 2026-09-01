@@ -1,0 +1,615 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: Work-社会科学研究-试标
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 指令评估":
+      - generic: "1"
+      - generic: 指令评估
+    - tab "2 输入文件":
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Agent执行轨迹":
+      - generic: "3"
+      - generic: Agent执行轨迹
+    - tab "4 产物文件":
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估" [active] [selected]:
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 考点修改":
+      - generic: "6"
+      - generic: 考点修改
+    - tab "7 AI打分":
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - heading "Rubrics 评分标准" [level=3]
+    - heading "Rubrics 评估" [level=3]
+    - article:
+      - strong: Rubric 1
+      - text: 权重：
+      - strong: "2"
+      - generic: 评分规则
+      - generic: 生成的pdf文档文件名严格命名为民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf（注意：扩缩名，不得有错别字）
+      - strong: Rubric 1
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 2
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——生成的pdf文档文件名严格命名为民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf（注意：扩缩名，不得有错别字）
+      - strong: Rubric 2
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 3
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 文档必须在第二页独立制作目录，且目录的四个一级标题和十二个二级标题的文字、序号、标点符号（含引号、书名号）必须与参考答案的目录 100% 对应，不得擅自增减、合并或修改任何一个标题的文字。
+      - strong: Rubric 3
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 4
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档必须在第二页独立制作目录，且目录的四个一级标题和十二个二级标题的文字、序号、标点符号（含引号、书名号）必须与参考答案的目录 100% 对应，不得擅自增减、合并或修改任何一个标题的文字。
+      - strong: Rubric 4
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 5
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 文档中所有一级标题为黑体四号，二级标题为黑体小四
+      - strong: Rubric 5
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 6
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档中所有一级标题为黑体四号，二级标题为黑体小四
+      - strong: Rubric 6
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 7
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 文档中所有正文段落为宋体小四（12pt），并统一设为 1.5倍行距
+      - strong: Rubric 7
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 8
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档中所有正文段落为宋体小四（12pt），并统一设为 1.5倍行距
+      - strong: Rubric 8
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 9
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 报告正确指出该《儿童画报》的核心价值：一方面是研究“近代商业插画、美术教育和国民审美启蒙的重要切面”，另一方面反映了民国初年社会对“现代性”的渴望。
+      - strong: Rubric 9
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 10
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 报告明确指出画报插图体现了“西风东渐”的风格，并在结构上运用了焦点透视法即打破了传统国画的“散点透视”习惯
+      - strong: Rubric 10
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 11
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 报告明确得出画报插图为“中西合璧”的结论，并指出其是“民国建立后，西方及日本美术教育体系影响本土画家”的直观体现。
+      - strong: Rubric 11
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 12
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确得出画报插图为“中西合璧”的结论，并指出其是“民国建立后，西方及日本美术教育体系影响本土画家”的直观体现。
+      - strong: Rubric 12
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 13
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 报告明确指出画报通过使用大色块、粗线条和生动夸张的人物表情来契合低龄儿童认知，其核心目的不仅是“传授知识”，更是“培养视觉审美启蒙”。
+      - strong: Rubric 13
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 14
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 报告明确结合了附件提供的蔡元培《论儿童美育》引文，并得出结论：画报是对“儿童本位”现代教育思潮的具象化践行。
+      - strong: Rubric 14
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 15
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确结合了附件提供的蔡元培《论儿童美育》引文，并得出结论：画报是对“儿童本位”现代教育思潮的具象化践行。
+      - strong: Rubric 15
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 16
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 报告明确指出画报告别了晚清“长辈居高临下说教”的传统，转而采用“蹲下身与孩子交流的平等视角”。
+      - strong: Rubric 16
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 17
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确指出画报告别了晚清“长辈居高临下说教”的传统，转而采用“蹲下身与孩子交流的平等视角”。
+      - strong: Rubric 17
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 18
+      - text: 权重：
+      - strong: "7"
+      - generic: 评分规则
+      - generic: 报告明确指出画报肩负了“国民性改造”的任务，走出了“纯民间娱乐”范畴，成为社会精英推行“新民思想”的文化阵地。
+      - strong: Rubric 18
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 19
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确指出画报肩负了“国民性改造”的任务，走出了“纯民间娱乐”范畴，成为社会精英推行“新民思想”的文化阵地。
+      - strong: Rubric 19
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 20
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 报告明确指出画报通过普及近代工业文明产物，汽车，轮船等以及引导日常卫生纪律等具象路径，来潜移默化塑造现代社会价值观。
+      - strong: Rubric 20
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 21
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——报告明确指出画报通过普及近代工业文明产物，汽车，轮船等以及引导日常卫生纪律等具象路径，来潜移默化塑造现代社会价值观。
+      - strong: Rubric 21
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 22
+      - text: 权重：
+      - strong: "10"
+      - generic: 评分规则
+      - generic: 报告明确指出该《儿童画报》在近代儿童出版史中属于“关键一环”；并且明确指出了其核心价值：一方面是研究“近代商业插画、美术教育和国民审美启蒙的重要切面”，另一方面反映了民国初年社会对“现代性”的渴望。
+      - strong: Rubric 22
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 23
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 全文字数控制在 2000-3000 字的合理区间内（浮动200字内均算达标）
+      - strong: Rubric 23
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 24
+      - text: 权重：
+      - strong: "3"
+      - generic: 评分规则
+      - generic: 报告明确指出当前单期样本有限，当前的结论只能作为“切片式观察”，绝不能取代宏观史学研究，彻底规避了夸大定论。
+      - strong: Rubric 24
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 25
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 准确引用 [2]，明确指出蔡元培“陶冶活泼敏锐之性灵，养成高尚纯洁之人格”的核心主张，并得出其是“儿童本位教育思潮”具象化实践的结论。
+      - strong: Rubric 25
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 26
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——准确引用 [2]，明确指出蔡元培“陶冶活泼敏锐之性灵，养成高尚纯洁之人格”的核心主张，并得出其是“儿童本位教育思潮”具象化实践的结论。
+      - strong: Rubric 26
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 27
+      - text: 权重：
+      - strong: "3"
+      - generic: 评分规则
+      - generic: 报告正文中在描述视觉特征、分析理念或建议时，明确使用了参考文献应当符合国标格式（GB／T7714-2015或新的GB/T 7714-2025均可），而且应当采用交叉引用
+      - strong: Rubric 27
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 28
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 报告擅自添加了题目未要求的框架章节额外加设“前言”、“资料依据”、“结语”或“总览”等全新小节
+      - strong: Rubric 28
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 29
+      - text: 权重：
+      - strong: "-7"
+      - generic: 评分规则
+      - generic: 排版出现严重格式错乱，正文中突兀地出现了不同字体、字号混杂，或者图片/表格排版错位。
+      - strong: Rubric 29
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 30
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 报告为了凑齐论述，捏造了附件PDF扫描件中不可见的文字或栏目名称
+      - strong: Rubric 30
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 31
+      - text: 权重：
+      - strong: "5"
+      - generic: 评分规则
+      - generic: 文档末尾的参考文献列表必须明确包含附件原始材料 [1]（《儿童画报》扫描件）以及提供的蔡元培文献 [2]（《美育实施的方法》）
+      - strong: Rubric 31
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - strong: Rubric 32
+      - text: 权重：
+      - strong: "0"
+      - generic: 评分规则
+      - generic: 必过项未达成(命中本行即整题记 0 分):产出未能满足以下要求——文档末尾的参考文献列表必须明确包含附件原始材料 [1]（《儿童画报》扫描件）以及提供的蔡元培文献 [2]（《美育实施的方法》）
+      - strong: Rubric 32
+      - generic: "*Rubrics评估"
+      - radio "可以保留"
+      - generic: 可以保留
+      - radio "需要修改"
+      - generic: 需要修改
+      - radio "建议删除"
+      - generic: 建议删除
+      - generic: "*评估理由"
+      - textbox
+      - generic: 0 / 20000
+    - heading "Rubrics 整体评估" [level=3]
+    - generic: "*rubric评估"
+    - checkbox "考点覆盖不足"
+    - generic: 考点覆盖不足
+    - checkbox "考点区分度低"
+    - generic: 考点区分度低
+    - checkbox "考点赋分不合理"
+    - generic: 考点赋分不合理
+    - checkbox "考点相关性低"
+    - generic: 考点相关性低
+    - checkbox "考点局限"
+    - generic: 考点局限
+    - checkbox "无问题"
+    - generic: 无问题
+    - generic: rubric打分验证
+    - textbox
+    - generic: 0 / 20000
+    - generic: Rubric评估理由
+    - textbox
+    - generic: 0 / 20000

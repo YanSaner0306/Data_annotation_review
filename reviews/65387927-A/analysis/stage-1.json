@@ -1,0 +1,11 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "stage": 1,
+  "observable": "指令页已采集；网页未显示已有勾选结果。",
+  "findings": [],
+  "todo": [
+    "人工核对指令是否清晰、真实、资源完整、Rubric覆盖充分。"
+  ]
+}

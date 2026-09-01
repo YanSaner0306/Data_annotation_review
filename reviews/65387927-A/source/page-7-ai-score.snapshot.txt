@@ -1,0 +1,55 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: Work-社会科学研究-试标
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 指令评估":
+      - generic: "1"
+      - generic: 指令评估
+    - tab "2 输入文件":
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Agent执行轨迹":
+      - generic: "3"
+      - generic: Agent执行轨迹
+    - tab "4 产物文件":
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估":
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 考点修改":
+      - generic: "6"
+      - generic: 考点修改
+    - tab "7 AI打分" [active] [selected]:
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - heading "评分规则" [level=3]
+    - heading "Agent表现打分" [level=3]
+    - button "AI打分" [disabled]:
+      - generic: AI打分
+    - img "暂无数据"
+    - generic: 暂无修改后的 Rubrics 数据

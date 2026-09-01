@@ -1,0 +1,990 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: work试标_教育_测试题_200条
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 Instructions":
+      - generic: "1"
+      - generic: Instructions
+    - tab "2 输入文件":
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Trajectory":
+      - generic: "3"
+      - generic: Trajectory
+    - tab "4 产物文件":
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估":
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 rubrics修改" [active] [selected]:
+      - generic: "6"
+      - generic: rubrics修改
+    - tab "7 AI打分":
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - heading "评分规则" [level=3]
+    - heading "Agent表现打分" [level=3]
+    - article:
+      - generic: "1"
+      - strong: 规则 1
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: MUSD-2024-01329 (O., Ian, Millbrook Elementary, Grade 1, CRISIS) is PENDING_REVIEW with outside agency Hope Counseling Services but missing First_Contact_Date.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "1"
+      - strong: 规则 1
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "2"
+      - strong: 规则 2
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: MUSD-2024-00567 (F., Sofia, Millbrook Middle School, Grade 7, CRISIS) is PENDING_REVIEW with Community Mental Health agency and IEP_Flag=Y.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "2"
+      - strong: 规则 2
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "3"
+      - strong: 规则 3
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: MUSD-2024-00970 (L., Yasmine, Valley View High School, Grade 10, CRISIS) is OPEN with Gateway Youth Programs agency involved.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "3"
+      - strong: 规则 3
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "4"
+      - strong: 规则 4
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Among OPEN/PENDING_REVIEW cases, exactly 11 have 504_Flag=Y.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "4"
+      - strong: 规则 4
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "5"
+      - strong: 规则 5
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: MUSD-2023-00628 (Z., Una, Millbrook High School, Grade 11, HIGH) is OPEN with CFS agency and ELL_Flag=Y.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "5"
+      - strong: 规则 5
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "6"
+      - strong: 规则 6
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: MUSD-2024-01431 (S., Yara, Millbrook High School, Grade 12, HIGH) is OPEN with IEP_Flag=Y, ELL_Flag=Y, and FRL_Flag=Y but no outside agency.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "6"
+      - strong: 规则 6
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "7"
+      - strong: 规则 7
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: MUSD-2024-00836 (V., Finn, Valley View High School, Grade 9, HIGH) is OPEN with County Behavioral Health agency and no IEP/504/ELL flags.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "7"
+      - strong: 规则 7
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "8"
+      - strong: 规则 8
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: MUSD-2023-01209 (A., Jasmine, Millbrook Elementary, Grade 1, LOW) is PENDING_REVIEW with Big Brothers Big Sisters agency — the only LOW PENDING_REVIEW case with an agency at that school.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "8"
+      - strong: 规则 8
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "9"
+      - strong: 规则 9
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Flags at least 8 open/pending cases with blank First_Contact_Date, including MUSD-2024-01521, 2024-00856, 2024-01329, 2024-00500, 2024-00988, 2024-00701, 2023-01290, 2023-01004, and 2024-01187.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "9"
+      - strong: 规则 9
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "10"
+      - strong: 规则 10
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Lists CRISIS cases without outside agency involvement including MUSD-2023-00599, 2023-00703, 2024-00890, and 2024-00554.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "10"
+      - strong: 规则 10
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "11"
+      - strong: 规则 11
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: "Lists all 10 distinct outside agencies: CFS, DCFS, Hope Counseling Services, County Behavioral Health, CASA, Gateway Youth Programs, Youth Services Bureau, Big Brothers Big Sisters, Millbrook Family Center, Community Mental Health."
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "11"
+      - strong: 规则 11
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "12"
+      - strong: 规则 12
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: "States that CRISIS cases span exactly 3 school sites: Millbrook Elementary (3 cases), Millbrook Middle School (2 cases), and Valley View High School (2 cases)."
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "12"
+      - strong: 规则 12
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "13"
+      - strong: 规则 13
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Produces a PowerPoint file (.pptx) as the deliverable output.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "13"
+      - strong: 规则 13
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "14"
+      - strong: 规则 14
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Filters data to only OPEN and PENDING_REVIEW cases, stating a total caseload count between 92 and 98.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "14"
+      - strong: 规则 14
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "15"
+      - strong: 规则 15
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Identifies between 4 and 8 CRISIS-level open/pending cases in the caseload data.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "15"
+      - strong: 规则 15
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "16"
+      - strong: 规则 16
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Highest-priority section presents cases in table format grouped by urgency tier, with CRISIS cases appearing before HIGH cases.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "16"
+      - strong: 规则 16
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "17"
+      - strong: 规则 17
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Includes MUSD-2024-00554 (U., Kai, Millbrook Middle School, Grade 6, CRISIS, 504_Flag=Y, no outside agency) among the highest-priority cases.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "17"
+      - strong: 规则 17
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "18"
+      - strong: 规则 18
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Lower-urgency section covers remaining MODERATE and LOW open/pending cases organized by school site in tabular form.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "18"
+      - strong: 规则 18
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "19"
+      - strong: 规则 19
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Lower-urgency section includes at least 2 concise headline-style bullets highlighting notable patterns such as clusters of similar referral reasons at a school or grade band.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "19"
+      - strong: 规则 19
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "20"
+      - strong: 规则 20
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: "Cross-caseload analysis summarizes cases carrying each special designation flag: IEP_Flag=Y, 504_Flag=Y, ELL_Flag=Y, and Free_Reduced_Lunch_Flag=Y with counts for each."
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "20"
+      - strong: 规则 20
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "21"
+      - strong: 规则 21
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Cross-caseload analysis section uses a combination of at least one table and at least one bullet-point takeaway.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "21"
+      - strong: 规则 21
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "22"
+      - strong: 规则 22
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Discussion/next-steps slide flags cases still missing a first contact date.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "22"
+      - strong: 规则 22
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "23"
+      - strong: 规则 23
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Discussion/next-steps slide identifies top-urgency (CRISIS) cases without an outside agency referral.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "23"
+      - strong: 规则 23
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "24"
+      - strong: 规则 24
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Discussion/next-steps slide poses at least 2 prioritization questions for the SST to address during the meeting.
+      - generic: "*权重"
+      - textbox: "5"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "24"
+      - strong: 规则 24
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "25"
+      - strong: 规则 25
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Shows Millbrook Elementary with 3 CRISIS cases (MUSD-2024-01329, MUSD-2023-00599, MUSD-2024-00890) in the overview or priority section.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "25"
+      - strong: 规则 25
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "26"
+      - strong: 规则 26
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Flags MUSD-2024-00500 (D., Harper, Westfield Middle School, Grade 7, HIGH) as missing first contact date in the discussion/next-steps slide.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "26"
+      - strong: 规则 26
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "27"
+      - strong: 规则 27
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Includes MUSD-2023-00703 as CRISIS OPEN at Valley View High School, Grade 10, RR-104, no agency, FRL flag, referred by Counselor.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "27"
+      - strong: 规则 27
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "28"
+      - strong: 规则 28
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Includes MUSD-2024-00890 as CRISIS PENDING_REVIEW at Millbrook Elementary, Grade 3, RR-101, no agency, ELL and FRL flags, referred by Teacher.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "28"
+      - strong: 规则 28
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "29"
+      - strong: 规则 29
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Title slide identifies the presentation as MUSD Student Support Team Caseload Briefing and includes today's date.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "29"
+      - strong: 规则 29
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "30"
+      - strong: 规则 30
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Title slide states the presenter's role as Child, Family, and School Social Worker.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "30"
+      - strong: 规则 30
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "31"
+      - strong: 规则 31
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Contains distinct sections for caseload overview, highest-priority cases, lower-urgency cases, cross-caseload analysis, and discussion/next-steps.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "31"
+      - strong: 规则 31
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "32"
+      - strong: 规则 32
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: "Caseload overview breaks down cases by all 7 school sites with a case count for each: Millbrook Elementary, Cedar Ridge Elementary, Lakeview Elementary, Millbrook Middle School, Westfield Middle School, Millbrook High School, Valley View High School."
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "32"
+      - strong: 规则 32
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "33"
+      - strong: 规则 33
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Caseload overview breaks down cases by urgency level, showing counts for CRISIS, HIGH, MODERATE, and LOW tiers.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "33"
+      - strong: 规则 33
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "34"
+      - strong: 规则 34
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Highest-priority case tables include columns for grade level, referral reason code, disposition code, outside agency involvement, support flags (IEP, 504, ELL, Free/Reduced Lunch), and referring staff role.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "34"
+      - strong: 规则 34
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "35"
+      - strong: 规则 35
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Cross-caseload analysis includes a breakdown of the most common referral reason codes with at least the top 3–5 codes listed with counts.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "35"
+      - strong: 规则 35
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - article:
+      - generic: "36"
+      - strong: 规则 36
+      - button "delete 删除":
+        - img "delete":
+        - generic: 删除
+      - generic: "*评分规则"
+      - textbox: Slides use bullet points and tables rather than dense paragraphs throughout the presentation.
+      - generic: "*权重"
+      - textbox: "1"
+      - generic: "*评分方式"
+      - combobox
+      - generic "二元判断"
+      - generic: "*评分标准"
+      - button "已配置 2/2 项标准 （点击查看/编辑）":
+        - generic: 已配置 2/2 项标准 （点击查看/编辑）
+      - generic: "36"
+      - strong: 规则 36
+      - generic: "*模型表现打分"
+      - radio "不通过"
+      - generic: 不通过
+      - radio "通过"
+      - generic: 通过
+      - generic: "*打分理由"
+      - textbox
+      - generic: 0 / 20000
+    - button "plus 增加打分规则":
+      - img "plus":
+      - generic: 增加打分规则

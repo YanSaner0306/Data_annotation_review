@@ -1,0 +1,68 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: Work-社会科学研究-试标
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 指令评估":
+      - generic: "1"
+      - generic: 指令评估
+    - tab "2 输入文件" [active] [selected]:
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Agent执行轨迹":
+      - generic: "3"
+      - generic: Agent执行轨迹
+    - tab "4 产物文件":
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估":
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 考点修改":
+      - generic: "6"
+      - generic: 考点修改
+    - tab "7 AI打分":
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - heading "输入文件" [level=3]
+    - paragraph: 本任务关联 1 个输入文件，可点击预览查看内容
+    - generic "儿童画报_第125期.pdf"
+    - generic: 3.15 MB
+    - button "预览":
+      - text: 预览
+    - separator
+    - heading "回答区" [level=3]
+    - generic: "*输入文件评估"
+    - checkbox "文件不完整"
+    - generic: 文件不完整
+    - checkbox "文件不相关"
+    - generic: 文件不相关
+    - checkbox "数据格式不正确"
+    - generic: 数据格式不正确
+    - checkbox "缺失关键字段"
+    - generic: 缺失关键字段
+    - checkbox "无问题"
+    - generic: 无问题

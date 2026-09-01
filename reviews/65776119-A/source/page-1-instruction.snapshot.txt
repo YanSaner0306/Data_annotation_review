@@ -1,0 +1,67 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: work试标_教育_测试题_200条
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 Instructions" [selected]:
+      - generic: "1"
+      - generic: Instructions
+    - tab "2 输入文件":
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Trajectory":
+      - generic: "3"
+      - generic: Trajectory
+    - tab "4 产物文件":
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估":
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 rubrics修改":
+      - generic: "6"
+      - generic: rubrics修改
+    - tab "7 AI打分":
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - heading "id" [level=3]
+    - generic: 33a92088e0626368fb04ce763bb0b808
+    - heading "Instruction" [level=3]
+    - generic: "You are a Child, Family, and School Social Worker at Millbrook Unified School District (MUSD). Your supervisor has asked you to prepare a PowerPoint presentation summarizing the supplementary case information you have collected for an upcoming Student Support Team (SST) meeting. The SST includes the school psychologist, school nurse, guidance counselors, and site administrators. The deck will be walked through slide-by-slide so the interdisciplinary team can understand each student's background and prioritize next steps. Using the student_support_referrals.csv file, filter to all records where Case_Status is OPEN or PENDING_REVIEW. Organize the presentation as follows: Begin with a title slide identifying this as the MUSD Student Support Team Caseload Briefing, including today's date and your role. Next, provide a caseload overview section that summarizes the total number of open and pending-review cases, broken down by school site and by urgency level. Present these distributions in a summary table so the team can see volume and severity at a glance. Then present a section dedicated to the highest-priority cases by urgency tier. For each case, present the key identifying and contextual fields from the data — grade level, referral reason, disposition, outside agency involvement, support flag statuses, and referring staff role. Organize in table format grouped by urgency tier, highest first, so the team can immediately identify where to focus. Follow with a section covering the remaining lower-urgency open and pending-review cases. Summarize these in tabular form organized by school site, with key case details. Use concise headline-style bullets to highlight any notable patterns, such as clusters of similar referral reasons at a particular school or grade band. Include a cross-caseload analysis section: a breakdown of the most common referral reason codes across the open/pending caseload, a count of cases involving outside agencies and which agencies appear most frequently, and a summary of how many cases carry special designation flags found in the data. Present this as a combination of small tables and key-takeaway bullets. Close with a discussion and next-steps slide that flags cases still missing a first contact date, identifies any top-urgency cases without an outside agency referral, and poses prioritization questions for the SST to address during the meeting. Keep slides to concise, scannable content — use bullet points and tables rather than paragraphs. Reference files are available in your current working directory. Save all final deliverables to the `deliverables/` folder — keep it clean and only include files that are part of your final output."
+    - separator
+    - heading "回答区" [level=3]
+    - generic: "*指令评估"
+    - checkbox "指令模糊"
+    - generic: 指令模糊
+    - checkbox "缺乏真实价值"
+    - generic: 缺乏真实价值
+    - checkbox "资源缺失"
+    - generic: 资源缺失
+    - checkbox "无问题"
+    - generic: 无问题
+    - generic: "*指令问题说明"
+    - textbox
+    - generic: 0 / 20000

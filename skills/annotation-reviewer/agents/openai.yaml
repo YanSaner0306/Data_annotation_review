@@ -1,0 +1,6 @@
+interface:
+  display_name: Annotation Reviewer
+  short_description: Prepare evidence-based A/B annotation drafts without submitting
+  default_prompt: Use $annotation-reviewer to capture or review a SkyVendor annotation task without submitting it.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,85 @@
+- main:
+  - navigation:
+    - list:
+      - link "标注任务":
+        - /url: /skyvendor/dashboard/annotation/tasks
+      - listitem: /
+      - generic: work试标_教育_测试题_200条
+      - listitem: /
+      - listitem: 子任务标注
+  - generic: "处理中 : 1 / 1"
+  - button "fullscreen 全屏展示":
+    - img "fullscreen":
+    - generic: 全屏展示
+  - img "check-circle":
+  - generic: 保存成功
+  - generic: 自动领取
+  - switch
+  - button "提交任务":
+    - generic: 提交任务
+  - button "down":
+    - img "down":
+  - tablist "Qwenwork 标注步骤":
+    - tab "1 Instructions":
+      - generic: "1"
+      - generic: Instructions
+    - tab "2 输入文件":
+      - generic: "2"
+      - generic: 输入文件
+    - tab "3 Trajectory":
+      - generic: "3"
+      - generic: Trajectory
+    - tab "4 产物文件" [selected]:
+      - generic: "4"
+      - generic: 产物文件
+    - tab "5 考点评估":
+      - generic: "5"
+      - generic: 考点评估
+    - tab "6 rubrics修改":
+      - generic: "6"
+      - generic: rubrics修改
+    - tab "7 AI打分":
+      - generic: "7"
+      - generic: AI打分
+    - tab "8 总结":
+      - generic: "8"
+      - generic: 总结
+  - button "Rubrics 对比":
+    - generic: Rubrics 对比
+  - tabpanel:
+    - heading "输出文件" [level=3]
+    - paragraph: 模型最终生成的交付文件，请核对格式与内容是否符合要求
+    - generic "deliverable _2_.pptx"
+    - generic: 87.1 KB
+    - button "预览" [active]:
+      - text: 预览
+    - separator
+    - heading "回答区" [level=3]
+    - generic: "*产物评估"
+    - checkbox "任务未完成"
+    - generic: 任务未完成
+    - checkbox "不可交付"
+    - generic: 不可交付
+    - checkbox "结构不完整"
+    - generic: 结构不完整
+    - checkbox "排版质量差"
+    - generic: 排版质量差
+    - checkbox "专业错误"
+    - generic: 专业错误
+    - checkbox "基础内容错误"
+    - generic: 基础内容错误
+    - checkbox "信息密度低"
+    - generic: 信息密度低
+    - checkbox "输入引用错误"
+    - generic: 输入引用错误
+    - checkbox "无问题"
+    - generic: 无问题
+    - generic: "*产物评估理由"
+    - textbox
+    - generic: 0 / 20000
+- dialog "deliverable _2_.pptx":
+  - button "Close":
+    - generic "关闭":
+      - img "close":
+  - generic: deliverable _2_.pptx
+  - iframe

@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "基础内容错误"
+  ],
+  "reason": "【A6 基础内容错误】候选问题：第1页使用 April 12, 2026，但指令要求 today's date，需核对生成日期；第2页将 102 Open 与 40 Pending Review 合计命名为 Total Active Cases，可能造成源字段状态口径漂移。【定位】PPT 第1页、第2页；Rubric 14、29。以上均为候选判断，需人工确认。",
+  "status": "candidate",
+  "human_confirmed": false
+}

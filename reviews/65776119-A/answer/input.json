@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "无问题"
+  ],
+  "reason": "输入文件 student_support_referrals.csv 已显示且可预览；当前未从页面观察到缺失或格式错误。",
+  "status": "candidate",
+  "human_confirmed": false
+}

@@ -1,0 +1,11 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "stage": 2,
+  "observable": "网页显示 Trajectory列表 (30)。",
+  "findings": [],
+  "todo": [
+    "逐Turn检查理解、规划、工具调用、重复失败和闭环核验；不得根据Turn数量直接判错。"
+  ]
+}

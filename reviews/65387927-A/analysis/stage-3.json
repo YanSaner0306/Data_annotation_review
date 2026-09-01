@@ -1,0 +1,29 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "stage": 3,
+  "observable": "网页显示 3 个产物条目。",
+  "findings": [
+    {
+      "stage": 3,
+      "label": "A6",
+      "status": "candidate",
+      "human_confirmed": false,
+      "problem": "指令要求的文件扩展名为大写 .PDF，但页面列出的产物名称为小写 .pdf；需人工确认平台是否区分大小写以及哪一个文件是最终交付物。",
+      "location": "指令页的文件命名要求；产物文件页的文件名列表",
+      "evidence": {
+        "requested": "民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.PDF",
+        "observed": [
+          "民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf",
+          "民国早期《儿童画报》对儿童美育与社会启蒙的影响研究简报.pdf"
+        ]
+      },
+      "treatment": "保留",
+      "confidence": "high"
+    }
+  ],
+  "todo": [
+    "逐文件预览/渲染并记录页码、字段、段落或表格证据。"
+  ]
+}

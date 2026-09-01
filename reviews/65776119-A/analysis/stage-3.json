@@ -1,0 +1,46 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "stage": 3,
+  "observable": "网页显示 1 个产物条目。",
+  "findings": [
+    {
+      "stage": 3,
+      "label": "A6",
+      "status": "candidate",
+      "human_confirmed": false,
+      "problem": "标题页使用 April 12, 2026，但指令要求使用 today’s date；需人工根据任务执行日期核对是否为正确日期。",
+      "location": "输出 PPTX 第1页标题页；Instruction 的 today's date 要求",
+      "evidence": {
+        "instruction_phrase": "today's date",
+        "observed_output": "April 12, 2026"
+      },
+      "treatment": "保留",
+      "confidence": "medium",
+      "english_original": "Include today's date.",
+      "chinese_reason": "输出日期可能不是任务实际执行日期，需按任务日期核对。",
+      "english_revision": "Include the current date at the time this presentation is generated."
+    },
+    {
+      "stage": 3,
+      "label": "A6",
+      "status": "candidate",
+      "human_confirmed": false,
+      "problem": "输出将 OPEN 与 PENDING_REVIEW 合计 142 标为 Total Active Cases；指令要求的是 open/pending-review caseload，术语可能造成状态口径不一致，需人工核对。",
+      "location": "输出 PPTX 第2页 Caseload Overview；Instruction 的 OPEN or PENDING_REVIEW 过滤条件",
+      "evidence": {
+        "instruction_phrase": "filter to all records where Case_Status is OPEN or PENDING_REVIEW",
+        "observed_output": "142 Total Active Cases; 102 Open; 40 Pending Review"
+      },
+      "treatment": "修改",
+      "confidence": "medium",
+      "english_original": "Summarize the total number of open and pending-review cases.",
+      "chinese_reason": "标题使用 Total Active Cases，可能把 OPEN/PENDING_REVIEW 重新命名为 Active，需改为与源字段一致的状态名称。",
+      "english_revision": "Summarize the total number of OPEN and PENDING_REVIEW cases, using the source status names consistently."
+    }
+  ],
+  "todo": [
+    "逐文件预览/渲染并记录页码、字段、段落或表格证据。"
+  ]
+}

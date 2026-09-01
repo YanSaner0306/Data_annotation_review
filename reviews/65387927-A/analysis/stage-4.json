@@ -1,0 +1,11 @@
+{
+  "status": "candidate",
+  "human_confirmed": false,
+  "manual_review_required": true,
+  "stage": 4,
+  "observable": "AI打分按钮当前禁用，页面提示暂无修改后的Rubrics数据。",
+  "findings": [],
+  "todo": [
+    "在Stage 1-3人工核实后，对原始评分和Rubric设计做一致性判断。"
+  ]
+}
